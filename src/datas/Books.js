@@ -348,13 +348,23 @@ export function getBooks() {
     },
     {
       id: 70, title: "The 5AM Club", author: ["Robin Sharma"], year: 2018, readIn: 2025, rating: 5, coverImage: "/images/70.jpg",
-      note: "N/A",
-      takeaway: "N/A"
+      note: "Even though the second read was less exciting, I realized how much of the book's wisdom I've already been living for years. It showed me that early mornings, discipline, and focus create the foundation for growth.",
+      takeaway: "Change is uncomfortable at first, but consistent early-morning practice builds resilience, creativity, and long-term growth."
     },
     {
-      id: 71, title: "Your Next Five Moves", author: ["Greg Dinkin", "Patrick Bet-David"], year: 2020, readIn: 2025, rating: 5, coverImage: "/images/71.jpg",
-      note: "N/A",
-      takeaway: "N/A"
-    }
+      id: 71, title: "Your Next Five Moves", author: ["Greg Dinkin", "Patrick Bet-David"], year: 2020, readIn: 2025, rating: 4, coverImage: "/images/71.jpg",
+      note: "The book feels like a a collection of references from other self-help books, making it a good recap of general business advice, but its fast-paced and slightly chaotic structure made the information hard to retain.",
+      takeaway: "The book taught me that success is not a solo game and that effective leadership is about building a strong, trustworthy team by hiring people smarter than you and granting them equity to foster a sense of ownership."
+    },
+    {
+      id: 72, title: "Find Your Why", author: ["Simon Sinek", "David Mead","Peter Docker"], year: 2017, readIn: 2025, rating: 3, coverImage: "/images/72.jpg",
+      note: "This book works best as a practical guide for teams rather than individuals. It provides clear frameworks for finding a shared WHY, but it depends heavily on collaboration, which limited its impact for me personally.",
+      takeaway: "Fulfillment runs deeper than happiness; it comes from living your values and serving something bigger than yourself."
+    },
+    // {
+    //   id: 73, title: "Stop Overthinking", author: ["Nick Trenton"], year: 2021, readIn: 2025, rating: 4, coverImage: "/images/73.jpg",
+    //   note: "N/A",
+    //   takeaway: "N/A"
+    // }
   ];
 }
