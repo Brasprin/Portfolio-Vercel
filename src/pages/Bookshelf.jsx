@@ -181,7 +181,11 @@ export default function Bookshelf() {
             >
               {/* Book Cover */}
               <div className={styles.cover}>
-                <img src={book.coverImage} alt={book.title} className={styles.coverImage} />
+                {book.coverImage ? (
+                  <img src={book.coverImage} alt={book.title} className={styles.coverImage} />
+                ) : (
+                  <div className={`${styles.coverImage} ${styles.coverPlaceholder}`} aria-hidden="true" />
+                )}
                 <div className={styles.coverOverlay}></div>
                 <div className={styles.coverContent}>
                   <h3 className={styles.coverTitle}>{book.title}</h3>
@@ -204,14 +208,18 @@ export default function Bookshelf() {
                   <div className={styles.stars}>{renderStars(book.rating)}</div>
                   <span className={styles.ratingText}>({book.rating}/5)</span>
                 </div>
-                <p className={styles.year}>Published: {book.year}</p>
-                <div className={styles.noteContainer}>
-                  <p className={styles.note}>"{book.note}"</p>
-                </div>
-                <div className={styles.takeawayContainer}>
-                  <p className={styles.takeawayLabel}>Key Takeaway</p>
-                  <p className={styles.takeawayText}>{book.takeaway}</p>
-                </div>
+                {book.year && <p className={styles.year}>Published: {book.year}</p>}
+                {book.note && (
+                  <div className={styles.noteContainer}>
+                    <p className={styles.note}>"{book.note}"</p>
+                  </div>
+                )}
+                {book.takeaway && (
+                  <div className={styles.takeawayContainer}>
+                    <p className={styles.takeawayLabel}>Key Takeaway</p>
+                    <p className={styles.takeawayText}>{book.takeaway}</p>
+                  </div>
+                )}
               </div>
             </div>
           ))}
