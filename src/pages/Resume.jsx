@@ -23,7 +23,7 @@ export default function Resume() {
             <span className={styles.school}><strong>National University</strong>, Quezon City, Philippines</span>
             <span className={styles.degreeInfo}>
               <em><strong>Science, Technology, Engineering, and Mathematics</strong></em>
-              <span className={styles.degreeDate}>(Aug 2020 - 2022)</span>
+              <span className={styles.degreeDate}>(Aug 2020 - Jul 2022)</span>
             </span>
           </div>
         </div>
