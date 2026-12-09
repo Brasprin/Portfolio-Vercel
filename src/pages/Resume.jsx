@@ -33,13 +33,13 @@ export default function Resume() {
         <h2>EXPERIENCE</h2>
         <hr />
         <h3>Andrew L. Tan Data Science Institute</h3>
-        <p><strong><em>Intern</em></strong> (Oct 2026 - Dec 2026)</p>
+        <p><strong><em>Full Stack Developer</em></strong> (Oct 2026 - Dec 2026)</p>
         <ul>
-          <li>Developed features for Pulse, the institute's research unit management platform built with React, Django REST Framework, and Docker.</li>
-          <li>Built role-based access control with custom per-unit roles, a role and permission editor, and safeguards that block users from assigning roles stronger than their own.</li>
-          <li>Implemented space reservation and attendance features, including per-space availability, automatic booking cancellation on holidays, RFID setup, and controlled edits to time-in and time-out records.</li>
-          <li>Redesigned member and role management pages with sortable, paginated tables and simplified navigation for administrators and unit managers.</li>
-          <li>Removed login delays caused by the CKAN data catalog integration.</li>
+          <li>Developed and maintained features for a research management platform using React and Django REST Framework.</li>
+          <li>Implemented role-based access control and user management to secure access across the platform.</li>
+          <li>Built scheduling, reservation, and attendance features that support day-to-day operations.</li>
+          <li>Deployed and managed services using Docker and collaborated with the development team through GitHub.</li>
+          <li>Improved performance, usability, and reliability through bug fixes and interface enhancements.</li>
         </ul>
 
         <h3>Guildford</h3>
