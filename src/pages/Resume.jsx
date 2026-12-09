@@ -32,10 +32,10 @@ export default function Resume() {
       <section className={styles.experience}>
         <h2>EXPERIENCE</h2>
         <hr />
-        <h3>Andrew L. Tan Data Science Institute (ALTDSI), De La Salle University</h3>
+        <h3>Andrew L. Tan Data Science Institute</h3>
         <p><strong><em>Intern</em></strong> (Oct 2026 - Dec 2026)</p>
         <ul>
-          <li>Developed features for Pulse, ALTDSI's research unit management platform built with React, Django REST Framework, and Docker.</li>
+          <li>Developed features for Pulse, the institute's research unit management platform built with React, Django REST Framework, and Docker.</li>
           <li>Built role-based access control with custom per-unit roles, a role and permission editor, and safeguards that block users from assigning roles stronger than their own.</li>
           <li>Implemented space reservation and attendance features, including per-space availability, automatic booking cancellation on holidays, RFID setup, and controlled edits to time-in and time-out records.</li>
           <li>Redesigned member and role management pages with sortable, paginated tables and simplified navigation for administrators and unit managers.</li>
