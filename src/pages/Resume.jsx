@@ -32,6 +32,16 @@ export default function Resume() {
       <section className={styles.experience}>
         <h2>EXPERIENCE</h2>
         <hr />
+        <h3>Andrew L. Tan Data Science Institute</h3>
+        <p><strong><em>Intern</em></strong> (Oct 2026 - Dec 2026)</p>
+        <ul>
+          <li>Developed features for Pulse, the institute's research unit management platform built with React, Django REST Framework, and Docker.</li>
+          <li>Built role-based access control with custom per-unit roles, a role and permission editor, and safeguards that block users from assigning roles stronger than their own.</li>
+          <li>Implemented space reservation and attendance features, including per-space availability, automatic booking cancellation on holidays, RFID setup, and controlled edits to time-in and time-out records.</li>
+          <li>Redesigned member and role management pages with sortable, paginated tables and simplified navigation for administrators and unit managers.</li>
+          <li>Removed login delays caused by the CKAN data catalog integration.</li>
+        </ul>
+
         <h3>Guildford</h3>
         <p><strong><em>IT Support Specialist</em></strong> (Sept 2020 - Present)</p>
         <ul>
@@ -49,7 +59,7 @@ export default function Resume() {
         <p>C, Java, Javascript, MongoDB, MySQL, Python, HTML, CSS</p>
 
         <h3>Tools:</h3>
-        <p>Github, Figma, Jupyter Notebook, VS Code</p>
+        <p>Github, GitHub Actions, Docker, Figma, Jupyter Notebook, VS Code</p>
 
         <h3>Soft Skills:</h3>
         <p>Strong analytical and problem-solving skills, empathetic with emotional intelligence, able to work well in a team, and possess grit.</p>
@@ -57,7 +67,6 @@ export default function Resume() {
 
       <section className={styles.coursesTaken}>
         <h2>RELEVANT COURSEWORK</h2>
-        <p className={styles.note}>* Indicates courses currently being taken</p>
         <hr />
         <div className={`${styles.coursesRow} ${styles.threeCol}`}>
           <div className={styles.coursesCol}>
@@ -79,7 +88,7 @@ export default function Resume() {
                   <tr><td>CSSWENG</td><td>Software Engineering</td></tr>
                   <tr><td>CSMODEL</td><td>Statistical Modelling and Simulation</td></tr>
                   <tr><td>CSINTSY</td><td>Introduction to Intelligent Systems</td></tr>
-                  <tr><td>CSSECDV*</td><td>Secure Web Development</td></tr>
+                  <tr><td>CSSECDV</td><td>Secure Web Development</td></tr>
               </tbody>
             </table>
           </div>
@@ -96,9 +105,9 @@ export default function Resume() {
                 <tr><td>STSWENG</td><td>Advanced Software Engineering</td></tr>
                 <tr><td>STHCIUX</td><td>Human Computer Interactions</td></tr>
                 <tr><td>STINTSY</td><td>Advanced Intelligent Systems</td></tr>
-                <tr><td>STDISCM*</td><td>Distributed Computing</td></tr>
+                <tr><td>STDISCM</td><td>Distributed Computing</td></tr>
                 <tr><td>STCLOUD</td><td>Introduction to Cloud Computing</td></tr>
-                <tr><td>STMETHD*</td><td>ST Research Methods</td></tr>
+                <tr><td>STMETHD</td><td>ST Research Methods</td></tr>
                 <tr><td>SOLLDA1</td><td>Business Intelligence and Data Analytics</td></tr>
                 <tr><td>SOLLDT1</td><td>Digital Transformation for Executives</td></tr>
                 <tr><td>SOLLDV1</td><td>DevOps</td></tr>
@@ -123,7 +132,7 @@ export default function Resume() {
                   <tr><td>CCDSTRU</td><td>Discrete Structures</td></tr>
                   <tr><td>CCINFOM</td><td>Information Management</td></tr>
                   <tr><td>CCAPDEV</td><td>Web Application Development</td></tr>
-                  <tr><td>CCINOV8*</td><td>Innovation and Technology Management</td></tr>
+                  <tr><td>CCINOV8</td><td>Innovation and Technology Management</td></tr>
                   <tr><td>MTH101A</td><td>Foundation Course in Mathematics</td></tr>
                   <tr><td>STT101A</td><td>Foundation Course in Statistics</td></tr>
               </tbody>

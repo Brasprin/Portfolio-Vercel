@@ -361,10 +361,50 @@ export function getBooks() {
       note: "This book works best as a practical guide for teams rather than individuals. It provides clear frameworks for finding a shared WHY, but it depends heavily on collaboration, which limited its impact for me personally.",
       takeaway: "Fulfillment runs deeper than happiness; it comes from living your values and serving something bigger than yourself."
     },
-    // {
-    //   id: 73, title: "Stop Overthinking", author: ["Nick Trenton"], year: 2021, readIn: 2025, rating: 4, coverImage: "/images/73.jpg",
-    //   note: "N/A",
-    //   takeaway: "N/A"
-    // }
+    {
+      id: 73, title: "Stop Overthinking", author: ["Nick Trenton"], year: 2021, readIn: 2025, rating: 3, coverImage: "/images/73.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 74, title: "The Fine Art of Small Talk", author: ["Debra Fine"], year: 2005, readIn: 2025, rating: 3, coverImage: "/images/74.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 75, title: "As a Man Thinketh", author: ["James Allen"], year: 1903, readIn: 2025, rating: 5, coverImage: "/images/75.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 76, title: "The Power of Now", author: ["Eckhart Tolle"], year: 1997, readIn: 2025, rating: 5, coverImage: "/images/76.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 77, title: "Why We Sleep", author: ["Matthew Walker"], year: 2017, readIn: 2026, rating: 4, coverImage: "/images/77.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 78, title: "Atomic Habits", author: ["James Clear"], year: 2018, readIn: 2026, rating: 5, coverImage: "/images/78.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 79, title: "Same as Ever", author: ["Morgan Housel"], year: 2023, readIn: 2026, rating: 5, coverImage: "/images/79.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 80, title: "Discipline Is Destiny", author: ["Ryan Holiday"], year: 2022, readIn: 2026, rating: 4, coverImage: "/images/80.jpg",
+      note: "",
+      takeaway: ""
+    },
+    {
+      id: 81, title: "Ultralearning", author: ["Scott H. Young"], year: 2019, readIn: 2026, rating: 3, coverImage: "/images/81.jpg",
+      note: "",
+      takeaway: ""
+    },
   ];
 }

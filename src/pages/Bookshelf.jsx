@@ -3,6 +3,15 @@ import { Star, Calendar } from 'lucide-react';
 import styles from '../styles/Bookshelf.module.css';
 import { getBooks } from "../datas/Books";
 
+// Falls back to a plain placeholder when the cover is missing or its file hasn't been added yet
+function CoverImage({ src, alt }) {
+  const [failed, setFailed] = useState(false);
+  if (!src || failed) {
+    return <div className={`${styles.coverImage} ${styles.coverPlaceholder}`} aria-hidden="true" />;
+  }
+  return <img src={src} alt={alt} className={styles.coverImage} onError={() => setFailed(true)} />;
+}
+
 export default function Bookshelf() {
   const [hoveredCard, setHoveredCard] = useState(null);
   const [sortBy, setSortBy] = useState('recent'); 
@@ -181,7 +190,7 @@ export default function Bookshelf() {
             >
               {/* Book Cover */}
               <div className={styles.cover}>
-                <img src={book.coverImage} alt={book.title} className={styles.coverImage} />
+                <CoverImage src={book.coverImage} alt={book.title} />
                 <div className={styles.coverOverlay}></div>
                 <div className={styles.coverContent}>
                   <h3 className={styles.coverTitle}>{book.title}</h3>
@@ -204,14 +213,18 @@ export default function Bookshelf() {
                   <div className={styles.stars}>{renderStars(book.rating)}</div>
                   <span className={styles.ratingText}>({book.rating}/5)</span>
                 </div>
-                <p className={styles.year}>Published: {book.year}</p>
-                <div className={styles.noteContainer}>
-                  <p className={styles.note}>"{book.note}"</p>
-                </div>
-                <div className={styles.takeawayContainer}>
-                  <p className={styles.takeawayLabel}>Key Takeaway</p>
-                  <p className={styles.takeawayText}>{book.takeaway}</p>
-                </div>
+                {book.year && <p className={styles.year}>Published: {book.year}</p>}
+                {book.note && (
+                  <div className={styles.noteContainer}>
+                    <p className={styles.note}>"{book.note}"</p>
+                  </div>
+                )}
+                {book.takeaway && (
+                  <div className={styles.takeawayContainer}>
+                    <p className={styles.takeawayLabel}>Key Takeaway</p>
+                    <p className={styles.takeawayText}>{book.takeaway}</p>
+                  </div>
+                )}
               </div>
             </div>
           ))}
