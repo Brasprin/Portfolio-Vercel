@@ -2,7 +2,8 @@
 import styles from '../styles/Projects.module.css';
 
 const Projects = () => {
-  // Personal Projects
+  // Personal Projects (section is commented out below until there are real entries)
+  // eslint-disable-next-line no-unused-vars
   const personalProjects = [
     {
       title: "Coming Soon",
