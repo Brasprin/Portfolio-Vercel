@@ -13,7 +13,7 @@ export default function Resume() {
             <span className={styles.school}><strong>De La Salle University</strong>, Manila, Philippines</span>
             <span className={styles.degreeInfo}>
               <em><strong>Bachelor of Science in Computer Science Major in Software Technology</strong></em>
-              <span className={styles.degreeDate}>(Sept 2022 - Present)</span>
+              <span className={styles.degreeDate}>(Sept 2022 - Feb 2027)</span>
             </span>
           </div>
         </div>
@@ -33,7 +33,7 @@ export default function Resume() {
         <h2>EXPERIENCE</h2>
         <hr />
         <h3>Andrew L. Tan Data Science Institute</h3>
-        <p><strong><em>Full Stack Developer</em></strong> (Oct 2026 - Dec 2026)</p>
+        <p><strong><em>Full Stack Developer Intern</em></strong> (Oct 2026 - Dec 2026)</p>
         <ul>
           <li>Developed and maintained features for a research management platform using React and Django REST Framework.</li>
           <li>Implemented role-based access control and user management to secure access across the platform.</li>
