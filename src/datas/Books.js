@@ -367,42 +367,42 @@ export function getBooks() {
       takeaway: ""
     },
     {
-      id: 74, title: "The Fine Art of Small Talk", author: ["Debra Fine"], year: 2005, readIn: 2025, rating: 3, coverImage: "",
+      id: 74, title: "The Fine Art of Small Talk", author: ["Debra Fine"], year: 2005, readIn: 2025, rating: 3, coverImage: "/images/74.jpg",
       note: "",
       takeaway: ""
     },
     {
-      id: 75, title: "As a Man Thinketh", author: ["James Allen"], year: 1903, readIn: 2025, rating: 5, coverImage: "",
+      id: 75, title: "As a Man Thinketh", author: ["James Allen"], year: 1903, readIn: 2025, rating: 5, coverImage: "/images/75.jpg",
       note: "",
       takeaway: ""
     },
     {
-      id: 76, title: "The Power of Now", author: ["Eckhart Tolle"], year: 1997, readIn: 2025, rating: 5, coverImage: "",
+      id: 76, title: "The Power of Now", author: ["Eckhart Tolle"], year: 1997, readIn: 2025, rating: 5, coverImage: "/images/76.jpg",
       note: "",
       takeaway: ""
     },
     {
-      id: 77, title: "Why We Sleep", author: ["Matthew Walker"], year: 2017, readIn: 2026, rating: 4, coverImage: "",
+      id: 77, title: "Why We Sleep", author: ["Matthew Walker"], year: 2017, readIn: 2026, rating: 4, coverImage: "/images/77.jpg",
       note: "",
       takeaway: ""
     },
     {
-      id: 78, title: "Atomic Habits", author: ["James Clear"], year: 2018, readIn: 2026, rating: 5, coverImage: "/images/4.jpg",
+      id: 78, title: "Atomic Habits", author: ["James Clear"], year: 2018, readIn: 2026, rating: 5, coverImage: "/images/78.jpg",
       note: "",
       takeaway: ""
     },
     {
-      id: 79, title: "Same as Ever", author: ["Morgan Housel"], year: 2023, readIn: 2026, rating: 5, coverImage: "",
+      id: 79, title: "Same as Ever", author: ["Morgan Housel"], year: 2023, readIn: 2026, rating: 5, coverImage: "/images/79.jpg",
       note: "",
       takeaway: ""
     },
     {
-      id: 80, title: "Discipline Is Destiny", author: ["Ryan Holiday"], year: 2022, readIn: 2026, rating: 4, coverImage: "",
+      id: 80, title: "Discipline Is Destiny", author: ["Ryan Holiday"], year: 2022, readIn: 2026, rating: 4, coverImage: "/images/80.jpg",
       note: "",
       takeaway: ""
     },
     {
-      id: 81, title: "Ultralearning", author: ["Scott H. Young"], year: 2019, readIn: 2026, rating: 3, coverImage: "",
+      id: 81, title: "Ultralearning", author: ["Scott H. Young"], year: 2019, readIn: 2026, rating: 3, coverImage: "/images/81.jpg",
       note: "",
       takeaway: ""
     },
